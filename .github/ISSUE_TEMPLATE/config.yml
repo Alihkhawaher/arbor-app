@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Arbor in VS Code, in the browser or in the terminal
+    url: https://github.com/Alihkhawaher/Arbor/issues/new/choose
+    about: That version has a place of its own.
+  - name: A security problem
+    url: https://github.com/Alihkhawaher/arbor-app/security/advisories/new
+    about: Please tell us in private, not in an issue.
+  - name: A question about the license
+    url: https://technlov.com/contact
+    about: Write to Technlov.
+  - name: A problem with Omni Server
+    url: https://github.com/Alihkhawaher/omni-server/issues/new/choose
+    about: Our model server has a place of its own.

@@ -1,0 +1,8 @@
+Arbor for Windows
+Copyright 2026 Arbor (https://github.com/Alihkhawaher/Arbor)
+
+Ported from Cline (https://github.com/cline/cline), Copyright 2026 Cline Bot Inc., Apache License 2.0 (part 2 of LICENSE), by way of
+Arbor for VS Code, which is built on it: the system prompts, tool names, tool schemas, tool result texts and the forgiving edit
+matcher, as far as they are Cline's. They were rewritten in Rust and changed.
+
+The work of others that is in the exe: THIRD-PARTY.txt.

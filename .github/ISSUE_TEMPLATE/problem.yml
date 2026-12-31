@@ -1,0 +1,59 @@
+name: Report a problem
+description: Something in Arbor for Windows doesn't work, or not as you expected
+labels: [problem]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everybody can read this.** Please don't post chats, keys, passwords or private files. For a security problem, use [the private way](https://github.com/Alihkhawaher/arbor-app/security/advisories/new).
+
+        This is for the Windows app. For Arbor in VS Code, in the browser or in the terminal, [write here](https://github.com/Alihkhawaher/Arbor/issues/new/choose).
+
+        يمكنك الكتابة بالعربية. الجميع يستطيع قراءة ما تكتبه هنا، فلا تنشر محادثات أو مفاتيح أو كلمات مرور أو ملفات خاصة.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+      description: If there was a message, write its words. ماذا حدث، وماذا كنت تتوقع؟
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Arbor's version
+      description: "In Arbor: Settings, then About. If it doesn't open, write the name of the file you downloaded."
+      placeholder: "Arbor 0.1.29"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: What do we have to do to see it too?
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: input
+    id: model
+    attributes:
+      label: Provider or model server, and model
+      description: Only the names. Leave out keys and private addresses.
+      placeholder: "llama.cpp on my own PC, and the model's name"
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press the Windows key, type "winver" and press Enter.
+      placeholder: "Windows 11, 25H2"
+  - type: input
+    id: pc
+    attributes:
+      label: Graphics card, driver and memory (RAM)
+      description: Helps when a model runs on this PC, or when the window looks wrong.
+  - type: textarea
+    id: crash
+    attributes:
+      label: If Arbor closed by itself
+      description: "Arbor writes down where in its code that happened, in the file crash.txt in its data folder, usually %LOCALAPPDATA%\\Programs\\Arbor\\data. No chat and no file of yours is in it. Paste its last lines here."
+      render: text
